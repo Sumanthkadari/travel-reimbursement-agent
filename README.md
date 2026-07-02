@@ -168,7 +168,7 @@ travel-reimbursement-agent/
 
 ---
 
-## screenshots of resonses in screenshots folder
+## screenshots in screenshots folder
 
 - Include the following screenshots:
 - Project folder structure
