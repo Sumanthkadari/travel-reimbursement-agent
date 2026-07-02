@@ -1,0 +1,150 @@
+{
+  "receipts": [
+    {
+      "receipt_id": "RCP-001-1",
+      "claim_id": "CLM-001",
+      "date": "2024-03-10",
+      "vendor": "United Airlines",
+      "amount": 480.00,
+      "category": "airfare",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-001-2",
+      "claim_id": "CLM-001",
+      "date": "2024-03-10",
+      "vendor": "Marriott Chicago",
+      "amount": 510.00,
+      "category": "hotel",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-001-3",
+      "claim_id": "CLM-001",
+      "date": "2024-03-10",
+      "vendor": "Various Restaurants",
+      "amount": 135.00,
+      "category": "meals",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-002-1",
+      "claim_id": "CLM-002",
+      "date": "2024-03-05",
+      "vendor": "Delta Airlines",
+      "amount": 2200.00,
+      "category": "airfare",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD",
+      "notes": "Business class ticket - 5.5 hour flight"
+    },
+    {
+      "receipt_id": "RCP-002-2",
+      "claim_id": "CLM-002",
+      "date": "2024-03-05",
+      "vendor": "Hotel Nikko SF",
+      "amount": 1290.00,
+      "category": "hotel",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-002-3",
+      "claim_id": "CLM-002",
+      "date": "2024-03-01",
+      "vendor": "Amazon Web Services",
+      "amount": 400.00,
+      "category": "conference",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-003-1",
+      "claim_id": "CLM-003",
+      "date": "2024-02-20",
+      "vendor": "JetBlue",
+      "amount": 320.00,
+      "category": "airfare",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-003-3",
+      "claim_id": "CLM-003",
+      "date": "2024-02-21",
+      "vendor": "The Capital Grille",
+      "amount": 145.00,
+      "category": "meals",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD",
+      "notes": "Includes alcohol charges of $45"
+    },
+    {
+      "receipt_id": "RCP-003-4",
+      "claim_id": "CLM-003",
+      "date": "2024-02-21",
+      "vendor": "AMC Theaters",
+      "amount": 45.00,
+      "category": "personal_entertainment",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-004-1",
+      "claim_id": "CLM-004",
+      "date": "2024-03-15",
+      "vendor": "British Airways",
+      "amount": 2800.00,
+      "category": "airfare",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-004-2",
+      "claim_id": "CLM-004",
+      "date": "2024-03-15",
+      "vendor": "The Savoy",
+      "amount": 3500.00,
+      "category": "hotel",
+      "attachment_status": "attached",
+      "itemized": true,
+      "currency": "USD",
+      "notes": "Luxury hotel - per night rate $500 exceeds high-cost city limit of $350"
+    },
+    {
+      "receipt_id": "RCP-004-3",
+      "claim_id": "CLM-004",
+      "date": "2024-03-15",
+      "vendor": "Various",
+      "amount": 850.00,
+      "category": "meals",
+      "attachment_status": "attached",
+      "itemized": false,
+      "currency": "USD"
+    },
+    {
+      "receipt_id": "RCP-004-4",
+      "claim_id": "CLM-004",
+      "date": "2024-03-15",
+      "vendor": "Various",
+      "amount": 300.00,
+      "category": "ground_transport",
+      "attachment_status": "attached",
+      "itemized": false,
+      "currency": "USD"
+    }
+  ]
+}

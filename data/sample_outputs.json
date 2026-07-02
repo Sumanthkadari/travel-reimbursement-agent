@@ -1,0 +1,156 @@
+[
+  {
+    "claim_id": "CLM-001",
+    "employee_name": "Alice Johnson",
+    "decision": "approve",
+    "approved_amount": 1125.00,
+    "deducted_amount": 0.00,
+    "rejected_amount": 0.00,
+    "approver_required": "Direct Manager",
+    "missing_documents": [],
+    "policy_references": [
+      "Section 2.1 - Airfare (domestic max $1,500)",
+      "Section 2.2 - Hotel (standard city $200/night)",
+      "Section 2.3 - Meals (daily cap $100/day)"
+    ],
+    "deduction_details": [],
+    "manual_review_reasons": [],
+    "confidence": 0.97,
+    "explanation": "All three line items are within policy limits. Airfare ($480) is below the $1,500 domestic cap, hotel at $170/night is within the $200 standard city limit, and meals at $45/day average are within the $100 daily cap. Receipts are complete. Direct manager approval is on record.",
+    "tool_results_summary": {
+      "receipt_check": "pass",
+      "violations_count": 0,
+      "duplicate_risk": "NONE",
+      "approval_satisfied": true
+    }
+  },
+  {
+    "claim_id": "CLM-002",
+    "employee_name": "David Chen",
+    "decision": "partial_approve",
+    "approved_amount": 2770.00,
+    "deducted_amount": 1120.00,
+    "rejected_amount": 0.00,
+    "approver_required": "Department Head",
+    "missing_documents": [],
+    "policy_references": [
+      "Section 2.1 - Airfare (business class requires 8+ hour flight)",
+      "Section 2.2 - Hotel (high-cost city San Francisco limit $350/night)"
+    ],
+    "deduction_details": [
+      {
+        "item": "Delta Airlines Business Class (5.5h flight)",
+        "claimed": 2200.00,
+        "approved": 1320.00,
+        "reason": "Business class only permitted for flights exceeding 8 hours (Section 2.1). Flight was 5.5 hours. Economy estimate of 60% approved."
+      },
+      {
+        "item": "Hotel Nikko SF - 3 nights @ $430/night",
+        "claimed": 1290.00,
+        "approved": 1050.00,
+        "reason": "Hotel rate $430/night exceeds high-cost city limit of $350/night for San Francisco (Section 2.2). Approved: 3 × $350 = $1,050."
+      }
+    ],
+    "manual_review_reasons": [],
+    "confidence": 0.92,
+    "explanation": "Two deductions applied: business class airfare is not policy-eligible for a 5.5-hour flight (requires 8+ hours), and the hotel rate exceeds the San Francisco high-cost city cap of $350/night. Conference registration fee is fully approved. Department Head approval required for approved amount of $2,770."
+  },
+  {
+    "claim_id": "CLM-003",
+    "employee_name": "Maria Garcia",
+    "decision": "manual_review",
+    "approved_amount": 800.00,
+    "deducted_amount": 90.00,
+    "rejected_amount": 0.00,
+    "approver_required": "Direct Manager",
+    "missing_documents": [
+      "Hotel receipt for Boston Marriott (2 nights, $380) — required for amounts above $25 per Section 5"
+    ],
+    "policy_references": [
+      "Section 1 - Claims must be submitted within 30 days",
+      "Section 3 - Non-Reimbursable: Alcohol, Personal Entertainment",
+      "Section 5 - Receipt Requirements",
+      "Section 8 - Manual Review Triggers"
+    ],
+    "deduction_details": [
+      {
+        "item": "Alcohol charges within restaurant meal",
+        "claimed": 45.00,
+        "approved": 0.00,
+        "reason": "Alcohol is non-reimbursable per Section 3. $45 deducted from $145 restaurant bill."
+      },
+      {
+        "item": "AMC Theaters - Movie tickets",
+        "claimed": 45.00,
+        "approved": 0.00,
+        "reason": "Personal entertainment is non-reimbursable per Section 3."
+      }
+    ],
+    "manual_review_reasons": [
+      "Claim submitted 32 days after travel end (limit is 30 days) — requires Finance Director exception",
+      "Hotel receipt missing for $380 expense (Section 5 requires receipts above $25)",
+      "3 policy violations in a single claim triggers manual review (Section 8)"
+    ],
+    "confidence": 0.88,
+    "explanation": "This claim has three issues requiring human review: late submission (32 days vs 30-day limit), missing hotel receipt ($380), and non-reimbursable charges (alcohol + movie tickets totaling $90). The reviewer should determine if a late-submission exception applies and obtain the hotel receipt before releasing payment."
+  },
+  {
+    "claim_id": "CLM-004",
+    "employee_name": "James Park",
+    "decision": "manual_review",
+    "approved_amount": 6250.00,
+    "deducted_amount": 1200.00,
+    "rejected_amount": 0.00,
+    "approver_required": "VP or Director",
+    "missing_documents": [],
+    "policy_references": [
+      "Section 2.2 - Hotel London high-cost city limit $350/night",
+      "Section 2.3 - Meals daily cap $100/day",
+      "Section 4 - Approval Thresholds (VP+ for $5,001–$10,000)",
+      "Section 8 - Manual Review Triggers (total claim > $5,000)"
+    ],
+    "deduction_details": [
+      {
+        "item": "The Savoy London - 7 nights @ $500/night",
+        "claimed": 3500.00,
+        "approved": 2450.00,
+        "reason": "Hotel rate $500/night exceeds high-cost city (London) limit of $350/night. Approved: 7 × $350 = $2,450."
+      },
+      {
+        "item": "Meals - 7 days",
+        "claimed": 850.00,
+        "approved": 700.00,
+        "reason": "Meal total exceeds daily cap of $100/day × 7 days = $700. Excess $150 deducted per Section 2.3."
+      }
+    ],
+    "manual_review_reasons": [
+      "Total claim exceeds $5,000 threshold — auto-routes to manual review per Section 8",
+      "VP or Director approval required and cannot be auto-verified in this system",
+      "Hotel significantly over limit ($500 vs $350 cap) — reviewer may wish to explore if a policy exception was pre-approved"
+    ],
+    "confidence": 0.91,
+    "explanation": "This high-value international claim requires VP or Director approval and manual review due to the $6,250 approved amount. Two deductions were applied: hotel over the London limit and meal overage. The reviewer should confirm VP sign-off and verify whether a hotel exception was pre-approved for The Savoy."
+  },
+  {
+    "claim_id": "CLM-005",
+    "employee_name": "Alice Johnson",
+    "decision": "manual_review",
+    "approved_amount": 1125.00,
+    "deducted_amount": 0.00,
+    "rejected_amount": 0.00,
+    "approver_required": "Direct Manager",
+    "missing_documents": [],
+    "policy_references": [
+      "Section 6 - Duplicate Claim Policy"
+    ],
+    "deduction_details": [],
+    "manual_review_reasons": [
+      "HIGH-RISK DUPLICATE: This claim matches CLM-001 (same employee, same vendor, same date, same amount for all 3 line items)",
+      "United Airlines $480 on 2024-03-10 duplicates CLM-001 item I-001-1",
+      "Marriott Chicago $510 on 2024-03-10 duplicates CLM-001 item I-001-2",
+      "Meals $135 on 2024-03-10 duplicates CLM-001 item I-001-3"
+    ],
+    "confidence": 0.99,
+    "explanation": "This claim is a near-exact duplicate of CLM-001 submitted by the same employee. All three line items match on vendor, date, and amount. Per Section 6, duplicate submissions may constitute a policy violation and require investigation before any payment is made. Do not process until reviewed."
+  }
+]

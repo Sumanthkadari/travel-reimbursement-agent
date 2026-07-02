@@ -1,0 +1,59 @@
+{
+  "expense_limits": {
+    "airfare": {
+      "domestic_roundtrip": 1500,
+      "international_roundtrip": 3500,
+      "business_class_min_hours": 8,
+      "advance_booking_days": 7
+    },
+    "hotel": {
+      "standard_city_per_night": 200,
+      "high_cost_city_per_night": 350,
+      "high_cost_cities": ["New York", "San Francisco", "London", "Tokyo", "Singapore", "NYC"],
+      "max_consecutive_nights": 14,
+      "personal_stay_reimbursement_pct": 0.80
+    },
+    "meals": {
+      "breakfast_per_day": 20,
+      "lunch_per_day": 30,
+      "dinner_per_day": 60,
+      "daily_total_cap": 100,
+      "alcohol_reimbursable": false
+    },
+    "ground_transport": {
+      "rental_car_per_day": 80,
+      "mileage_per_mile": 0.67,
+      "parking_per_day": 30
+    },
+    "conference": {
+      "max_per_event": 2000
+    },
+    "incidentals": {
+      "internet_phone_per_day": 15,
+      "tip_max_pct": 0.15,
+      "checked_bags_reimbursable": 1
+    }
+  },
+  "approval_thresholds": [
+    { "min": 0,     "max": 500,   "approver": "Self" },
+    { "min": 501,   "max": 2000,  "approver": "Direct Manager" },
+    { "min": 2001,  "max": 5000,  "approver": "Department Head" },
+    { "min": 5001,  "max": 10000, "approver": "VP or Director" },
+    { "min": 10001, "max": null,  "approver": "Finance Director + CEO" }
+  ],
+  "receipt_required_above": 25,
+  "claim_submission_deadline_days": 30,
+  "duplicate_detection_window_days": 60,
+  "non_reimbursable_categories": [
+    "alcohol",
+    "minibar",
+    "personal_entertainment",
+    "gifts",
+    "souvenirs",
+    "fines",
+    "first_class_upgrade",
+    "companion_travel",
+    "gym",
+    "spa"
+  ]
+}

@@ -1,0 +1,256 @@
+[
+  {
+    "claim_id": "CLM-001",
+    "employee_id": "EMP-101",
+    "employee_name": "Alice Johnson",
+    "department": "Sales",
+    "manager": "Bob Smith",
+    "travel_start_date": "2024-03-10",
+    "travel_end_date": "2024-03-13",
+    "submission_date": "2024-03-20",
+    "destination": "Chicago",
+    "business_purpose": "Q1 Client Meeting with Acme Corp",
+    "total_claimed": 1125.00,
+    "line_items": [
+      {
+        "item_id": "I-001-1",
+        "category": "airfare",
+        "description": "Round-trip flight ORD-NYC economy",
+        "amount": 480.00,
+        "date": "2024-03-10",
+        "vendor": "United Airlines",
+        "receipt_attached": true,
+        "receipt_id": "RCP-001-1"
+      },
+      {
+        "item_id": "I-001-2",
+        "category": "hotel",
+        "description": "Marriott Chicago - 3 nights",
+        "amount": 510.00,
+        "date": "2024-03-10",
+        "vendor": "Marriott Chicago",
+        "receipt_attached": true,
+        "receipt_id": "RCP-001-2",
+        "nights": 3,
+        "per_night_rate": 170.00,
+        "city": "Chicago"
+      },
+      {
+        "item_id": "I-001-3",
+        "category": "meals",
+        "description": "Meal expenses over 3 days",
+        "amount": 135.00,
+        "date": "2024-03-10",
+        "vendor": "Various",
+        "receipt_attached": true,
+        "receipt_id": "RCP-001-3",
+        "days": 3
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-002",
+    "employee_id": "EMP-205",
+    "employee_name": "David Chen",
+    "department": "Engineering",
+    "manager": "Sarah Lee",
+    "travel_start_date": "2024-03-05",
+    "travel_end_date": "2024-03-08",
+    "submission_date": "2024-03-22",
+    "destination": "San Francisco",
+    "business_purpose": "AWS re:Invent Conference attendance",
+    "total_claimed": 3890.00,
+    "line_items": [
+      {
+        "item_id": "I-002-1",
+        "category": "airfare",
+        "description": "Round-trip flight to SFO business class",
+        "amount": 2200.00,
+        "date": "2024-03-05",
+        "vendor": "Delta Airlines",
+        "receipt_attached": true,
+        "receipt_id": "RCP-002-1",
+        "flight_duration_hours": 5.5,
+        "class": "business"
+      },
+      {
+        "item_id": "I-002-2",
+        "category": "hotel",
+        "description": "Hotel Nikko SF - 3 nights",
+        "amount": 1290.00,
+        "date": "2024-03-05",
+        "vendor": "Hotel Nikko SF",
+        "receipt_attached": true,
+        "receipt_id": "RCP-002-2",
+        "nights": 3,
+        "per_night_rate": 430.00,
+        "city": "San Francisco"
+      },
+      {
+        "item_id": "I-002-3",
+        "category": "conference",
+        "description": "AWS re:Invent registration fee",
+        "amount": 400.00,
+        "date": "2024-03-01",
+        "vendor": "Amazon Web Services",
+        "receipt_attached": true,
+        "receipt_id": "RCP-002-3"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-003",
+    "employee_id": "EMP-310",
+    "employee_name": "Maria Garcia",
+    "department": "Marketing",
+    "manager": "Tom Wilson",
+    "travel_start_date": "2024-02-20",
+    "travel_end_date": "2024-02-22",
+    "submission_date": "2024-03-25",
+    "destination": "Boston",
+    "business_purpose": "Marketing Summit",
+    "total_claimed": 890.00,
+    "line_items": [
+      {
+        "item_id": "I-003-1",
+        "category": "airfare",
+        "description": "Flight to Boston",
+        "amount": 320.00,
+        "date": "2024-02-20",
+        "vendor": "JetBlue",
+        "receipt_attached": true,
+        "receipt_id": "RCP-003-1"
+      },
+      {
+        "item_id": "I-003-2",
+        "category": "hotel",
+        "description": "Hotel stay 2 nights",
+        "amount": 380.00,
+        "date": "2024-02-20",
+        "vendor": "Boston Marriott",
+        "receipt_attached": false,
+        "nights": 2,
+        "per_night_rate": 190.00,
+        "city": "Boston"
+      },
+      {
+        "item_id": "I-003-3",
+        "category": "meals",
+        "description": "Dinner with client - includes wine",
+        "amount": 145.00,
+        "date": "2024-02-21",
+        "vendor": "The Capital Grille",
+        "receipt_attached": true,
+        "receipt_id": "RCP-003-3",
+        "notes": "Includes $45 alcohol charges"
+      },
+      {
+        "item_id": "I-003-4",
+        "category": "personal_entertainment",
+        "description": "Movie tickets",
+        "amount": 45.00,
+        "date": "2024-02-21",
+        "vendor": "AMC Theaters",
+        "receipt_attached": true,
+        "receipt_id": "RCP-003-4"
+      }
+    ]
+  },
+  {
+    "claim_id": "CLM-004",
+    "employee_id": "EMP-422",
+    "employee_name": "James Park",
+    "department": "Finance",
+    "manager": "Linda Brown",
+    "travel_start_date": "2024-03-15",
+    "travel_end_date": "2024-03-22",
+    "submission_date": "2024-03-28",
+    "destination": "London",
+    "business_purpose": "Annual Finance Leadership Forum",
+    "total_claimed": 7450.00,
+    "line_items": [
+      {
+        "item_id": "I-004-1",
+        "category": "airfare",
+        "description": "Round-trip JFK-LHR economy",
+        "amount": 2800.00,
+        "date": "2024-03-15",
+        "vendor": "British Airways",
+        "receipt_attached": true,
+        "receipt_id": "RCP-004-1",
+        "flight_duration_hours": 7.0,
+        "class": "economy"
+      },
+      {
+        "item_id": "I-004-2",
+        "category": "hotel",
+        "description": "The Savoy London - 7 nights",
+        "amount": 3500.00,
+        "date": "2024-03-15",
+        "vendor": "The Savoy",
+        "receipt_attached": true,
+        "receipt_id": "RCP-004-2",
+        "nights": 7,
+        "per_night_rate": 500.00,
+        "city": "London"
+      },
+      {
+        "item_id": "I-004-3",
+        "category": "meals",
+        "description": "Daily meals for 7 days",
+        "amount": 850.00,
+        "date": "2024-03-15",
+        "vendor": "Various",
+        "receipt_attached": true,
+        "receipt_id": "RCP-004-3",
+        "days": 7
+      },
+      {
+        "item_id": "I-004-4",
+        "category": "ground_transport",
+        "description": "Taxi and tube transport",
+        "amount": 300.00,
+        "date": "2024-03-15",
+        "vendor": "Various",
+        "receipt_attached": true,
+        "receipt_id": "RCP-004-4"
+      }
+    ]
+  },
+  {
+  "claim_id": "CLM-005",
+  "employee_id": "EMP-101",
+  "employee_name": "Alice Johnson",
+  "travel_start_date": "2024-03-10",
+  "travel_end_date": "2024-03-13",
+  "submission_date": "2024-03-21",
+  "destination": "Chicago",
+  "total_claimed": 1125,
+  "line_items": [
+    {
+      "item_id": "I-005-1",
+      "category": "airfare",
+      "amount": 480,
+      "date": "2024-03-10",
+      "vendor": "United Airlines",
+      "receipt_attached": true
+    },
+    {
+      "item_id": "I-005-2",
+      "category": "hotel",
+      "amount": 510,
+      "date": "2024-03-10",
+      "vendor": "Marriott Chicago",
+      "receipt_attached": true
+    },
+    {
+      "item_id": "I-005-3",
+      "category": "meals",
+      "amount": 135,
+      "date": "2024-03-10",
+      "vendor": "Various",
+      "receipt_attached": true
+    }
+  ]
+}
+]
